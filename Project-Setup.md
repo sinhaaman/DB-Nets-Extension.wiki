@@ -19,12 +19,13 @@ The code is in the [CPN_Tools_Code](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_A
    1. org.cpntools.simulator.extensions
    2. org.cpntools.simulator.extensions.launcher
    3. org.cpntools.accesscpn.model.tests ( optional but **highly** recommended to understand the unit test and modules)
+   4. Include all the projects mentioned in the class paths of the above projects.
 5. In the build path of the org.cpntools.simulator.extensions.launcher project, add [extension.dbnets](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/tree/master/CPN_Tools_Code/extension.dbnets) project as a project dependency.
-5. After setting up the extension on your IDE, in the build path of the project [extension.dbnets](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/tree/master/CPN_Tools_Code/extension.dbnets), add the paths to the external jar files, i.e., JAR files which are mentioned in the [CPN_Tools/extension.dbnets/external_jars](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/tree/master/CPN_Tools_Code/extension.dbnets/external_jars) folder.
-6. Clean all the projects.
-7. Close CPN Tools (if already opened).
-8. Run Launcher in the run configuration. This will run the CPN Tools extension server.
-9. Make sure that the desired extension is running in the extension server (sometimes hidden at the bottom right side in the windows taskbar).
+6. After setting up the extension on your IDE, in the build path of the project [extension.dbnets](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/tree/master/CPN_Tools_Code/extension.dbnets), add the paths to the external jar files, i.e., JAR files which are mentioned in the [CPN_Tools/extension.dbnets/external_jars](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/tree/master/CPN_Tools_Code/extension.dbnets/external_jars) folder.
+7. Clean all the projects.
+8. Close CPN Tools (if already opened).
+9. Run Launcher in the run configuration. This will run the CPN Tools extension server.
+10. Make sure that the desired extension is running in the extension server (sometimes hidden at the bottom right side in the windows taskbar).
 
 In order to know the extension development with CPN Tools please follow the tutorials on https://westergaard.eu/category/tutorials/
 
