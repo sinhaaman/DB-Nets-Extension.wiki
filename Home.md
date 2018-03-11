@@ -4,7 +4,7 @@ Author:
 1. Aman Sinha
 
 Supervisor:
-1. Marco Montali
+1. [Marco Montali](http://www.inf.unibz.it/~montali/)
 2. Andrey Rivkin
 
 In order to download CPN tools, visit [CPN Tools Homepage](http://cpntools.org/).
