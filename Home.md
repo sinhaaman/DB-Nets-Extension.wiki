@@ -11,7 +11,7 @@ In order to download CPN tools, visit [CPN Tools Homepage](http://cpntools.org/)
 
 Click [here](Project Setup) to know how to set up this project.
 
-Click [here](Using extension) to know how to use this extension.
+Click [here](Using Extension) to know how to use this extension.
 
 Refer [Ch. 4](https://gitlab.inf.unibz.it/Aman.Sinha/CPN_Aman/blob/master/report/Report/Aman_Sinha_Master_Thesis.pdf) for basics of DB-nets.
 
