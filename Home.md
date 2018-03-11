@@ -9,7 +9,7 @@ Supervisor:
 
 In order to download CPN tools, visit [CPN Tools Homepage](http://cpntools.org/).
 
-Click [here](Project setup) to know how to set up this project.
+Click [here](Project Setup) to know how to set up this project.
 
 Click [here](Using extension) to know how to use this extension.
 
