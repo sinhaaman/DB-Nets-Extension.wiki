@@ -8,7 +8,7 @@ To set up the project, you can use any IDE, however, we use [eclipse](https://ww
 
 In order to build the project, download the required submodules from http://cpntools.org/download . At the bottom of the [mentioned page](http://cpntools.org/download), one can download the source code written in ML. However, if one wants to use the JAVA APIs, please refer [Access/CPN](http://cpntools.org/accesscpn).
  
-The code is in the [https://github.com/sinhaaman/DB-Nets-Extension/tree/master/CPN_Tools_Code) directory. Download the code from the directory and place it in parallel with the required submodules.
+The code is in the [CPN_Tools_Code](https://github.com/sinhaaman/DB-Nets-Extension/tree/master/CPN_Tools_Code) directory. Download the code from the directory and place it in parallel with the required submodules.
 
 **Steps to set up the project:**
 
