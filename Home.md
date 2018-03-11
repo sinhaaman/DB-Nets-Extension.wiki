@@ -13,6 +13,8 @@ Click [here](Project-Setup) to know how to set up this project.
 
 Click [here](Using-Extension) to know how to use this extension.
 
+Tutorials for this extension is also provided. Click [here](https://github.com/sinhaaman/DB-Nets-Extension/tree/master/extension_videos) for tutorials.
+
 Refer [Ch. 4](https://github.com/sinhaaman/DB-Nets-Extension/blob/master/report/Report/Aman_Sinha_Master_Thesis.pdf) for basics of DB-nets.
 
 Refer [Ch. 5](https://github.com/sinhaaman/DB-Nets-Extension/blob/master/report/Report/Aman_Sinha_Master_Thesis.pdf) for implementation of DB-nets.
